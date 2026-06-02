@@ -5,5 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "awsiotsdk>=1.29.0",
+    "boto3>=1.43.19",
     "ruff>=0.15.15",
 ]
