@@ -7,5 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "awsiotsdk>=1.29.0",
     "boto3>=1.43.19",
+    "numpy>=2.4.6",
+    "opencv-python-headless>=4.13.0.92",
     "ruff>=0.15.15",
 ]

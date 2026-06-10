@@ -9,3 +9,10 @@ wheels/
 # Virtual environments
 .venv
 certificates/
+aws/
+awscliv2.zip
+test.jpg
+upload_test.py
+.vscode/
+.python-version
+
